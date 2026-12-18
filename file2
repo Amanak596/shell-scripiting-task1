@@ -1,0 +1,8 @@
+#!/bin/bash
+read day
+if (( $day == mon && $day == tue && $day == wed && $day == tur && $day == fri ))
+then
+    echo "Workday"
+else
+    echo "Holiday"
+fi
