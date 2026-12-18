@@ -1,0 +1,17 @@
+#!/bin/bash
+read marks
+if (( $marks > 90 ))
+then
+    echo "Distinction"
+elif (( $marks >= 75 && $marks < 90 ))
+then
+    echo "First class"
+elif (( $marks > 75 && $marks <= 60 ))
+then
+    echo "Second class"
+elif (( $marks <= 35 && $marks < 60 ))
+then
+     echo "pass"
+else
+    echo "fail"
+fi
